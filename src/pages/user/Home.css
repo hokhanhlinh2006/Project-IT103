@@ -1,0 +1,17 @@
+.home {
+  padding: 20px;
+}
+.post-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.post-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  border-radius: 6px;
+  background: #fff;
+}
+.post-card h3 {
+  margin: 0 0 10px;
+}

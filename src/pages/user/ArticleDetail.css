@@ -1,0 +1,11 @@
+.article-detail {
+  padding: 20px;
+}
+.article-detail ul {
+  list-style: none;
+  padding: 0;
+}
+.article-detail li {
+  padding: 6px;
+  border-bottom: 1px solid #ddd;
+}

@@ -1,0 +1,8 @@
+.admin-content ul {
+  margin-top: 10px;
+  list-style: none;
+  padding: 0;
+}
+.admin-content li {
+  margin: 8px 0;
+}

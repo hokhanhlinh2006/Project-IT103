@@ -1,0 +1,25 @@
+.post-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+.post-table th, .post-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+.btn-edit {
+  background: orange;
+  color: white;
+  padding: 6px 10px;
+  margin-right: 4px;
+  border: none;
+  cursor: pointer;
+}
+.btn-delete {
+  background: red;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  cursor: pointer;
+}

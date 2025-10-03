@@ -1,0 +1,25 @@
+.user-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+.user-table th, .user-table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+.btn-block {
+  background: red;
+  color: white;
+  padding: 6px 10px;
+  margin-right: 4px;
+  border: none;
+  cursor: pointer;
+}
+.btn-unblock {
+  background: green;
+  color: white;
+  padding: 6px 10px;
+  border: none;
+  cursor: pointer;
+}

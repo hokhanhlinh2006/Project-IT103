@@ -1,0 +1,19 @@
+.article-form {
+  width: 600px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+}
+.article-form form input,
+.article-form form textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+}
+.article-form form button {
+  padding: 10px 16px;
+  background: blue;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
